@@ -1,7 +1,9 @@
 site_name: NPC++语言教程
 site_description: 完整的NPC++语言学习教程，从基础到进阶
 site_author: Your Name
-site_url: https://example.com
+# site_url: https://example.com
+site_url: http://10.3.2.101:8000/DOC/
+use_directory_urls: true
 
 # Repository
 repo_name: npcpp-tutorial
